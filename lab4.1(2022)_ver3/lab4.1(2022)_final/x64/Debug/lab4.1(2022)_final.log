@@ -1,0 +1,5 @@
+﻿  vector.cpp
+C:\Users\Красавин\Desktop\4.1\lab4.1(2022)_final\lab4.1(2022)_final\vector.cpp(77,16): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+C:\Users\Красавин\Desktop\4.1\lab4.1(2022)_final\lab4.1(2022)_final\vector.cpp(78,16): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+C:\Users\Красавин\Desktop\4.1\lab4.1(2022)_final\lab4.1(2022)_final\vector.cpp(79,16): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+  lab4.1(2022)_final.vcxproj -> C:\Users\Красавин\Desktop\4.1\lab4.1(2022)_final\x64\Debug\lab4.1(2022)_final.exe
